@@ -372,11 +372,11 @@ A minimal, short-lived QEAA used to test issuance, presentation, and verificatio
 
 ### About
 
-One of the providers of eHerkenning for > 15 years. eHerkenning is a public private coöperation in the Netherlands where users can login on behalf of an organisation. The key ingredient are the issuing of, and using mandates (Browser/SAML based).
+One of the providers of eHerkenning for > 15 years. eHerkenning is a public private coöperation in the Netherlands where users can login on behalf of an organisation. The key ingredient are the issuing of, and using mandates (Browser/SAML based). See [reconi.nl](https://reconi.nl) for more information.
 
 ### Contact Point(s)
 
-- TODO
+- [René Bonte](mailto:rbonte@reconi.nl)
 
 ### Trust Services
 
@@ -384,20 +384,35 @@ One of the providers of eHerkenning for > 15 years. eHerkenning is a public priv
 
 ##### Documentation
 
-TODO
+[QeAA Issuer](https://recwebpoc.azurewebsites.net)
 
 ##### Supported Attestations
 
-###### TODO
+###### Hello World Attestation
 
 **Status**
 
-TODO
+Live 
 
 **Description**
 
-TODO
+A minimal, short-lived QEAA used to test issuance, presentation, and verification interoperability in pre-production wallet flows, according to WE BUILD Rulebook: https://github.com/webuild-consortium/webuild-attestation-rulebooks-catalog/tree/main/rulebooks/rb-hello-world
 
 **Supported formats**
 
-- TODO
+- SD-JWT
+
+
+###### The Authorisation Attestation
+
+**Status**
+
+TODO 
+
+**Description**
+
+Reconi will issue, specifically for BU3 and SC2 and mayby others, Authorisation Attestations. We hope there will be only one technical attestation, but if needed we will implement  different attestations for EU PoA, PoA, PoR etc. ToDo link(s) to the rulebooks https://github.com/webuild-consortium/webuild-attestation-rulebooks-catalog/tree/main/rulebooks
+
+**Supported formats**
+
+- SD-JWT
